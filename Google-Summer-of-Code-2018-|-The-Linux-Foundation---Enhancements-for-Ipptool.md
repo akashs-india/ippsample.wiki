@@ -172,5 +172,5 @@ The test file contains:
 ***
 ## Conclusion:
 
-The above mentioned tasks had been completed in the given time frame. The project was a great learning experience and was a great way to contribute to the open source community. I feel, I have realized all my expectations that I had from the project when I started and thanks to all those who have helped me in the same.
+The above mentioned tasks had been completed in the given time frame. The project was a great learning experience and was a great way to contribute to the open source community. I feel,I have realized all my expectations that I had from the project when I started and thanks to all those who have helped me in the same.
 
