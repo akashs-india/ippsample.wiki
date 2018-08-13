@@ -166,7 +166,10 @@ The test file contains:
 
 **Documentation used for Reference**: https://ftp.pwg.org/pub/pwg/candidates/cs-ippactuals10-20030313-5100.8.pdf
 ***
-
+## Work to be done
+1. Test file for PWG 5100.18-2015: IPP Shared Infrastructure Extensions (INFRA)
+1. Provide a way to run a subset of tests
+***
 ## Conclusion:
 
 The above mentioned tasks had been completed in the given time frame. The project was a great learning experience and was a great way to contribute to the open source community. I feel, I have realized all my expectations that I had from the project when I started and thanks to all those who have helped me in the same.
